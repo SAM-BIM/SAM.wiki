@@ -10,4 +10,4 @@
 
 1. [Tas EDSL](https://www.edsl.net/)
 
-1. [SAM installer](https://github.com/HoareLea/SAM_Deploy/releases)
+1. [SAM installer](https://github.com/SAM-BIM/SAM_Deploy/releases)
